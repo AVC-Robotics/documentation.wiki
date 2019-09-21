@@ -1,9 +1,9 @@
 # Using GitHUB
 ### Helpful Links
-* [How to use GitHub](https://guides.github.com/activities/hello-world/)
+* [Getting started with GitHub](https://guides.github.com/activities/hello-world/)
 * [Markdown reference](https://guides.github.com/features/mastering-markdown/)
 ### Contributing to Projects
-If you would like to contribute to any code (or anything else), you will need to be added as a Contributor to the repositories you wish to contribute to. Please contact the maintainer of @AVC-Robotics to set this up.
+If you would like to contribute code (or anything else), you will need to be added as a Contributor to the repositories you wish to contribute to. Please contact Nicholas Brunet <nbrunet1@avc.edu> to set this up.
 ### Making Edits
 1. Begin your edit in the `Development` branch, not the `Master` branch. This ensures that the `Master` branch only contains code that is ready to be deployed.
 2. When you finish editing a file, commit it. However, **if you have made significant modifications**, please select the "Create a new branch..." option when committing rather than the "Commit directly..." option. This will create a **pull request** and give everyone a chance to see what code is being added/removed/modified.
