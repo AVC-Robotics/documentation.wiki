@@ -1,14 +1,14 @@
 ## Arduino microcontroller
 ![](https://www.digibay.in/image/cache/data/se/465-a-arduino-uno-r3-atmega328-made-in-italy-190x190.jpg)
 
-The Arduino is a general self-contained purpose microcontroller board with digital (voltage on/off) and analog (variable voltage) input/output pins. These can be used to power and control a variety of sensors, motors, and other electronic components. More info [here](https://en.wikipedia.org/wiki/Arduino_Uno).
+The Arduino is a general purpose self-contained microcontroller board with digital and analog input/output pins. These can be used to control and receive data from a variety of sensors, motors, and other electronic components. More info on the [official website](https://www.arduino.cc/en/Guide/HomePage) and [Wikipedia](https://en.wikipedia.org/wiki/Arduino_Uno).
 
 The Arduino's native programming language is a modified (and slightly simplified) version of C/C++. Programs (called "sketches") can be loaded onto the board using the [Arduino IDE](https://www.arduino.cc/en/Main/Software). Extensive [libraries](https://www.arduino.cc/en/Reference/Libraries) allow the user to program a wide variety of components with simple commands.
 
-The versions of the board (typically clones) can be purchased alone for as little as $10 on Amazon. A complete kit with the board and lots of components can be purchased for about $30 [here](https://amzn.to/2wz948Y).
+The most popular version of the board is the Arduino Uno (pictured above). This can be purchased alone for as little as $10 on Amazon. A complete kit with the Uno and lots of components can be purchased for about $30 [here](https://amzn.to/2wz948Y). Note that we will be using the Arduino Mega board, which has a little more memory and (mainly) more pins. 
 
 **Links**
-- [Tutorial for beginners](https://www.instructables.com/id/A-Beginners-Guide-to-Arduino/)
+- [Tutorial for beginners](https://www.tutorialspoint.com/arduino/index.htm)
 - [Tutorials at Arduino.cc](https://www.arduino.cc/en/Tutorial/HomePage)
 
 ## HC-SR04 Ultrasonic Sensor
