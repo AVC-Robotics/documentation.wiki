@@ -20,3 +20,12 @@ This component sends and receives an audio signal. It has four pins labeled VCC,
 **Links**
 - [Tutorial (with sample code)](https://randomnerdtutorials.com/complete-guide-for-ultrasonic-sensor-hc-sr04/)
 - [Datasheet](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf)
+
+## MPU-9250
+![](https://www.creatroninc.com/7615-home_default/mpu9250-9-dof-imu.jpg)
+
+The MPU-9250 motion processing unit combines an accelerometer (for translational acceleration), a gyroscope (for angular velocity), and a magnetometer (a compass) in a very small package. Data from all three sensors can be combined to create very precise measurements of angular position (useful for determining when an object is turning). Although it has 9 pins, use of the [I2C protocol](https://learn.sparkfun.com/tutorials/i2c) means that we will only need to use four (two for power, two for communication).
+
+**Links**
+- [Tutorial](https://learn.sparkfun.com/tutorials/mpu-9250-hookup-guide?_ga=2.121584266.321024753.1582396097-2040971306.1582130732)
+- [Datasheet](http://www.invensense.com/wp-content/uploads/2015/02/PS-MPU-9250A-01-v1.1.pdf)
