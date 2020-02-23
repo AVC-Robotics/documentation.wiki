@@ -29,3 +29,12 @@ The MPU-9250 motion processing unit combines an accelerometer (for translational
 **Links**
 - [Tutorial](https://learn.sparkfun.com/tutorials/mpu-9250-hookup-guide?_ga=2.121584266.321024753.1582396097-2040971306.1582130732)
 - [Datasheet](http://www.invensense.com/wp-content/uploads/2015/02/PS-MPU-9250A-01-v1.1.pdf)
+
+## FS90R Servo Motor
+![](http://www.importronic.net/Fotos/pololu_2820_peq.jpg)
+
+This is a continuous servo motor that allows continuous 360-degree rotation with precise speed control. It has two power pins (voltage-in and ground) and one signal pin.
+
+**Links**
+- [General information](https://learn.sparkfun.com/tutorials/hobby-servo-tutorial/all)
+- [Sample code](https://www.arduino.cc/en/Tutorial/Sweep) (note that this code is written for a regular 180-degree servo, but it still works unmodified for a continuous servo)
