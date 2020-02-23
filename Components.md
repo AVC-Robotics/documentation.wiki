@@ -5,7 +5,7 @@ The Arduino is a general purpose self-contained microcontroller board with digit
 
 The Arduino's native programming language is a modified (and slightly simplified) version of C/C++. Programs (called "sketches") can be loaded onto the board using the [Arduino IDE](https://www.arduino.cc/en/Main/Software). Extensive [libraries](https://www.arduino.cc/en/Reference/Libraries) allow the user to program a wide variety of components with simple commands.
 
-The most popular version of the board is the Arduino Uno (pictured above). This can be purchased alone for as little as $10 on Amazon. A complete kit with the Uno and lots of components can be purchased for about $30 [here](https://amzn.to/2wz948Y). Note that we will be using the Arduino Mega board, which has a little more memory and (mainly) more pins. 
+The most popular version of the board is the Arduino Uno (pictured above). This can be purchased alone for as little as $10 on Amazon. A complete kit with the Uno and lots of components can be purchased for about $30 [here](https://amzn.to/2wz948Y). Note that we will be using the Arduino Mega board, which has a little more memory and more pins, but whose functionality is otherwise identical.
 
 **Links**
 - [Tutorial for beginners](https://www.tutorialspoint.com/arduino/index.htm)
